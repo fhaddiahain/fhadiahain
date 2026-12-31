@@ -27,3 +27,11 @@ Final-year **Informatics Engineering** student (GPA **3.80/4.00**) at **Universi
 | **TAHES & TAHES FSTI** | Web, UI/UX, AI Chatbot | 3rd Place INOTEK Malang 2025 & Faculty Research Portal (	ahes-fsti.site.je) |
 | **Medical AI: Diabetes XAI** | Python, Streamlit, Random Forest, SHAP | 92% Accuracy, 88% F1-Score with interactive SHAP waterfall plots |
 | **EsTehPintar BI** | Python, Streamlit, Pandas, WMA | 15.64% MAPE & 10,000-request stress test in 0.30s |
+---
+
+#### 📜 Intellectual Property & Publications
+- **Registered Software Copyright (HKI — Computer Program):** *Aplikasi Platform Digital TAHES FSTI*
+  - **Role:** Co-Inventor | **Registration No.:** `EC002026179600` (Status: **Granted**, SINTA / Kemdiktisaintek)
+  - *Note: Source code is kept private due to joint institutional & team intellectual property rights; live faculty portal available at `tahes-fsti.site.je`.*
+- **Journal Publication (Garuda-Indexed):** *Analysis of Online Transportation Customer Satisfaction Using C4.5 Algorithm* — Co-Author, **JITEEHA** Vol. 2, No. 1 (Feb 2025)
+- **Journal Publication (Garuda-Indexed):** *Data Mining Application for Classification of Online Transportation Customer Satisfaction Using C4.5 Algorithm* — Co-Author, **JITEEHA** Vol. 1, No. 1 (Feb 2024)
